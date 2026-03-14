@@ -1,0 +1,21 @@
+entero numero, suma
+
+inicio
+
+    suma <- 0
+    numero <- 0
+
+    mientras (numero >= 0) haga
+
+        escriba "Ingrese un numero positivo (negativo para terminar): "
+        lea numero
+
+        si (numero >= 0) entonces
+            suma <- suma + numero
+        fin si
+
+    fin mientras
+
+    escriba "La suma total es: ", suma
+
+fin
